@@ -188,7 +188,8 @@ jobs:
           # The lines below add the customizations listed using the CustomizationSelect script
           # The "\" is a continuation character 
           #   the line following a "\" cannot be blank - that causes the Action to never complete
-          /bin/bash -c "$(curl -fsSL \
+          # Patches come from loopandlearn/customization PR #124 (profiles stored in Loop settings)
+          PATCH_BRANCH=profiles_stored_settings /bin/bash -c "$(curl -fsSL \
           https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)" \
           profiles basal_lock
           
