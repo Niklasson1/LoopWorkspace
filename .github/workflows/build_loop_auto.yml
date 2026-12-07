@@ -190,11 +190,7 @@ jobs:
           #   the line following a "\" cannot be blank - that causes the Action to never complete
           /bin/bash -c "$(curl -fsSL \
           https://raw.githubusercontent.com/loopandlearn/lnl-scripts/main/CustomizationSelect.sh)" \
-          override_sens \
-          now_line \
-          lnl_icon \
-          2002 \
-          basal_lock
+          profiles basal_lock
           
           # LoopWorkspace patches
           # -applies any patches located in the LoopWorkspace/patches/ directory
